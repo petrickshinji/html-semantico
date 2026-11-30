@@ -1,0 +1,146 @@
+[
+  {
+    "id": 1,
+    "nome": "Logitech G Pro X Superlight 2",
+    "categoria": "Mouse",
+    "preco": 899,
+    "disponivel": true,
+    "jogos": ["CS2", "Valorant"],
+    "detalhes": {
+      "marca": "Logitech",
+      "info": "60g sem fio, sensor HERO 2"
+    }
+  },
+  {
+    "id": 2,
+    "nome": "Zowie XL2546K 240Hz",
+    "categoria": "Monitor",
+    "preco": 3299,
+    "disponivel": true,
+    "jogos": ["CS2", "Valorant"],
+    "detalhes": {
+      "marca": "BenQ Zowie",
+      "info": "24.5 polegadas, 240Hz, painel TN"
+    }
+  },
+  {
+    "id": 3,
+    "nome": "HyperX Cloud II Wireless",
+    "categoria": "Headset",
+    "preco": 749,
+    "disponivel": true,
+    "jogos": ["CS2", "Valorant", "LoL"],
+    "detalhes": {
+      "marca": "HyperX",
+      "info": "Sem fio, bateria de 30 horas"
+    }
+  },
+  {
+    "id": 4,
+    "nome": "Wooting 60HE+",
+    "categoria": "Teclado",
+    "preco": 1450,
+    "disponivel": false,
+    "jogos": ["Valorant", "CS2"],
+    "detalhes": {
+      "marca": "Wooting",
+      "info": "Switch magnético com Rapid Trigger"
+    }
+  },
+  {
+    "id": 5,
+    "nome": "Artisan Ninja FX Zero Soft",
+    "categoria": "Mousepad",
+    "preco": 480,
+    "disponivel": false,
+    "jogos": ["CS2", "Valorant"],
+    "detalhes": {
+      "marca": "Artisan",
+      "info": "Base Poron, foco em controle"
+    }
+  },
+  {
+    "id": 6,
+    "nome": "Razer DeathAdder V3 Pro",
+    "categoria": "Mouse",
+    "preco": 949,
+    "disponivel": true,
+    "jogos": ["CS2", "LoL"],
+    "detalhes": {
+      "marca": "Razer",
+      "info": "63g ergonômico, sem fio"
+    }
+  },
+  {
+    "id": 7,
+    "nome": "Alienware AW2523HF 360Hz",
+    "categoria": "Monitor",
+    "preco": 2899,
+    "disponivel": true,
+    "jogos": ["Valorant", "CS2"],
+    "detalhes": {
+      "marca": "Dell Alienware",
+      "info": "24.5 polegadas, Fast IPS 360Hz"
+    }
+  },
+  {
+    "id": 8,
+    "nome": "Logitech G Pro X 2 Lightspeed",
+    "categoria": "Headset",
+    "preco": 1299,
+    "disponivel": true,
+    "jogos": ["CS2", "Valorant", "LoL"],
+    "detalhes": {
+      "marca": "Logitech",
+      "info": "Drivers de 50mm, sem fio"
+    }
+  },
+  {
+    "id": 9,
+    "nome": "HyperX Alloy Origins Core",
+    "categoria": "Teclado",
+    "preco": 529,
+    "disponivel": true,
+    "jogos": ["LoL", "CS2"],
+    "detalhes": {
+      "marca": "HyperX",
+      "info": "Tamanho TKL, switch Red linear"
+    }
+  },
+  {
+    "id": 10,
+    "nome": "Zowie G-SR-SE Rouge",
+    "categoria": "Mousepad",
+    "preco": 319,
+    "disponivel": true,
+    "jogos": ["CS2", "Valorant"],
+    "detalhes": {
+      "marca": "BenQ Zowie",
+      "info": "Tecido uniforme para controle"
+    }
+  },
+  {
+    "id": 11,
+    "nome": "Razer Huntsman V3 Pro TKL",
+    "categoria": "Teclado",
+    "preco": 1390,
+    "disponivel": false,
+    "jogos": ["Valorant", "CS2"],
+    "detalhes": {
+      "marca": "Razer",
+      "info": "Switches ópticos ajustáveis"
+    }
+  },
+  {
+    "id": 12,
+    "nome": "AOC Hero 24G2 144Hz",
+    "categoria": "Monitor",
+    "preco": 999,
+    "disponivel": true,
+    "jogos": ["LoL", "CS2", "Valorant"],
+    "detalhes": {
+      "marca": "AOC",
+      "info": "23.8 polegadas, IPS 144Hz"
+    }
+  }
+]

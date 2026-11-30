@@ -173,3 +173,45 @@ footer address {
   font-style: normal;
 }
 
+.check-inline {
+  margin-top: 10px;
+}
+
+.check-inline input {
+  width: auto;
+  margin-right: 5px;
+}
+
+#resumo {
+  background-color: #eeeeee;
+  border: 1px solid #000000;
+  padding: 8px;
+  font-weight: bold;
+}
+
+#lista {
+  list-style-type: none;
+  padding: 0;
+  margin: 15px 0 0 0;
+}
+
+.cartao {
+  background: #ffffff;
+  border: 1px solid #000000;
+  border-left: 5px solid #006600;
+  padding: 12px;
+  margin-bottom: 12px;
+}
+
+.cartao[data-disponivel="false"] {
+  border-left-color: #990000;
+}
+
+.cartao h3 {
+  margin-top: 0;
+}
+
+.fav[aria-pressed="true"] {
+  background-color: #333333;
+  color: #ffffff;
+}

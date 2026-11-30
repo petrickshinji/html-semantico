@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Catálogo de Periféricos | Cenário BR de E-sports</title>
+  <meta name="description" content="Lista de periféricos usados no competitivo de CS2, LoL e Valorant com filtro por categoria, busca e ordenação.">
+  <link rel="canonical" href="https://petrickshinji.github.io/html-semantico/catalogo.html">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="estilo.css">
+  <script src="catalogo.js" defer></script>
+</head>
+<body>
+  <a class="pular" href="#conteudo">Pular para o conteúdo</a>
+
+  <header class="cabecalho-centro">
+    <h1>Cenário BR de E-sports</h1>
+    <nav aria-label="Principal">
+      <ul>
+        <li><a href="index.html">Jogos</a></li>
+        <li><a href="setup.html">Setup e treino</a></li>
+        <li><a href="catalogo.html" aria-current="page">Catálogo</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="conteudo">
+    <section aria-labelledby="t-catalogo">
+      <h2 id="t-catalogo">Catálogo de periféricos</h2>
+
+      <form id="filtros">
+        <fieldset>
+          <legend>Filtrar equipamentos</legend>
+
+          <label for="busca">Buscar por nome, marca ou jogo</label>
+          <input type="search" id="busca" name="busca" placeholder="Ex: Logitech, CS2, 240Hz">
+
+          <label for="categoria">Categoria</label>
+          <select id="categoria" name="categoria">
+            <option value="">Todas</option>
+          </select>
+
+          <label for="ordem">Ordenar por</label>
+          <select id="ordem" name="ordem">
+            <option value="nome">Nome</option>
+            <option value="menor-preco">Menor preço</option>
+            <option value="maior-preco">Maior preço</option>
+          </select>
+
+          <label class="check-inline">
+            <input type="checkbox" name="soDisponiveis">
+            Só disponíveis em estoque
+          </label>
+        </fieldset>
+      </form>
+
+      <p id="resumo" aria-live="polite">Carregando...</p>
+      <p id="vazio" hidden>Nenhum equipamento encontrado para esse filtro.</p>
+
+      <ul id="lista"></ul>
+    </section>
+  </main>
+
+  <template id="tpl-item">
+    <li class="cartao">
+      <h3 class="nome"></h3>
+      <p class="marca"></p>
+      <p class="jogos"></p>
+      <p class="preco"></p>
+      <button type="button" class="fav" aria-pressed="false">Favoritar</button>
+    </li>
+  </template>
+
+  <footer>
+    <address>IFTM Campus Uberaba Parque Tecnológico - 2026</address>
+  </footer>
+</body>
+</html>
